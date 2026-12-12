@@ -1,0 +1,21 @@
+{
+  "name": "duelo-numerico",
+  "version": "1.0.0",
+  "description": "Juego educativo de matemáticas multijugador (Redes de Computadoras II, UTM)",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node pruebas/ejecutar.js"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^5.3.0",
+    "socket.io": "^4.8.4"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.4"
+  }
+}

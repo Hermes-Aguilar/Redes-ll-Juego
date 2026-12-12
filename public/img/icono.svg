@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="2" y="2" width="28" height="28" rx="7" fill="#ef4444"/>
+  <rect x="34" y="2" width="28" height="28" rx="7" fill="#3b82f6"/>
+  <rect x="2" y="34" width="28" height="28" rx="7" fill="#22c55e"/>
+  <rect x="34" y="34" width="28" height="28" rx="7" fill="#a855f7"/>
+  <g fill="#fff" font-family="Arial, sans-serif" font-weight="bold" font-size="24" text-anchor="middle">
+    <text x="16" y="25">+</text><text x="48" y="25">−</text><text x="16" y="57">×</text><text x="48" y="57">÷</text>
+  </g>
+</svg>
