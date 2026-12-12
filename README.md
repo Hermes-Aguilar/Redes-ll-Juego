@@ -117,7 +117,7 @@ pruebas/         Pruebas automáticas con clientes Socket.IO reales (npm test)
 data/            usuarios.json (se crea solo; no se sube a git)
 ```
 
-El protocolo completo (todos los eventos y sus datos) y las decisiones de diseño están en [PLAN.md](PLAN.md).
+Las reglas, el protocolo completo (todos los eventos y sus datos) y el manejo de la latencia están en [DOCUMENTACION.md](DOCUMENTACION.md).
 
 ## Créditos
 
